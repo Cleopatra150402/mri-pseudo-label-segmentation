@@ -1,0 +1,11 @@
+# Install PyTorch separately using the official selector for your CUDA setup.
+# Then install nnU-Net v2 in a compatible environment.
+# Initial lightweight analysis dependencies:
+numpy
+pandas
+matplotlib
+scikit-learn
+SimpleITK
+nibabel
+jupyter
+pytest

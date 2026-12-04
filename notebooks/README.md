@@ -1,0 +1,1 @@
+Use notebooks for exploration only; move stable, reproducible logic into `src/`.

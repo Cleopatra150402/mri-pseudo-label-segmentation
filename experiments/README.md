@@ -1,0 +1,1 @@
+Create one folder per experiment with config, run metadata, logs, and a link/path to model checkpoints. Do not commit large checkpoints.

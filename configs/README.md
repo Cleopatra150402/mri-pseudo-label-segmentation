@@ -1,0 +1,1 @@
+Store version-controlled YAML/JSON experiment settings here. Record dataset split, target label, patch size, training settings, selection thresholds, and random seed.
